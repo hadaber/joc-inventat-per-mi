@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://cf5c7b4k024yo"]
+
+[ext_resource type="Script" uid="uid://cap0rlpt4ur8s" path="res://gameover.gd" id="1_2nw6q"]
+[ext_resource type="Texture2D" uid="uid://bk3oby341b3fd" path="res://Imatge3.png" id="1_kctv7"]
+[ext_resource type="FontFile" uid="uid://kds7xs014ngm" path="res://BitcountPropSingleInk-VariableFont.ttf" id="2_2nw6q"]
+[ext_resource type="Texture2D" uid="uid://dslpklkqwxcfd" path="res://Imatge1.png" id="3_w3x71"]
+[ext_resource type="Texture2D" uid="uid://c70e6t27kbli" path="res://Imatge2.png" id="4_af4fq"]
+[ext_resource type="AudioStream" uid="uid://cec6rf65gn5g2" path="res://game over.mp3" id="6_w3x71"]
+
+[node name="Control" type="Control" unique_id=1454447537]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2nw6q")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2006405923]
+layout_mode = 0
+offset_right = 1154.0
+offset_bottom = 646.0
+color = Color(0, 0, 0, 1)
+
+[node name="Imatge3" type="Sprite2D" parent="." unique_id=621758896]
+position = Vector2(576, 148.99998)
+scale = Vector2(0.52916664, 0.49583334)
+texture = ExtResource("1_kctv7")
+
+[node name="Label" type="Label" parent="." unique_id=1046344767]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 294.0
+offset_right = 767.0
+offset_bottom = 359.0
+theme_override_colors/font_color = Color(0.96425, 0, 0.35409027, 1)
+theme_override_fonts/font = ExtResource("2_2nw6q")
+theme_override_font_sizes/font_size = 53
+text = "HAS PERDUT!"
+
+[node name="replay" type="Button" parent="." unique_id=1181295779]
+layout_mode = 0
+offset_left = 343.0
+offset_top = 383.0
+offset_right = 441.0
+offset_bottom = 426.0
+theme_override_colors/font_color = Color(0.7529412, 0.20784314, 0.5019608, 1)
+theme_override_font_sizes/font_size = 25
+text = "REPLAY"
+
+[node name="menu" type="Button" parent="." unique_id=1748186240]
+layout_mode = 0
+offset_left = 730.0
+offset_top = 383.0
+offset_right = 813.0
+offset_bottom = 426.0
+theme_override_colors/font_color = Color(0.7547807, 0.20598418, 0.5010346, 1)
+theme_override_font_sizes/font_size = 25
+text = "MENU"
+
+[node name="replay i" type="Sprite2D" parent="." unique_id=1727669891]
+position = Vector2(393.37503, 486.5)
+scale = Vector2(0.29157555, 0.2697368)
+texture = ExtResource("3_w3x71")
+
+[node name="menu i" type="Sprite2D" parent="." unique_id=329998821]
+position = Vector2(770.5, 481.5)
+scale = Vector2(0.27130046, 0.24780704)
+texture = ExtResource("4_af4fq")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=311323673]
+stream = ExtResource("6_w3x71")
+
+[connection signal="pressed" from="replay" to="." method="_on_replay_pressed"]
+[connection signal="pressed" from="menu" to="." method="_on_menu_pressed"]

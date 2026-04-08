@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bq1r3aylqkm2d"]
+
+[ext_resource type="Texture2D" uid="uid://mky46iaeifd4" path="res://descarrega.jpeg" id="1_48gys"]
+[ext_resource type="Script" uid="uid://cs14uldkkgsc" path="res://menuinici.gd" id="1_qnk3e"]
+[ext_resource type="FontFile" uid="uid://kds7xs014ngm" path="res://BitcountPropSingleInk-VariableFont.ttf" id="2_umahp"]
+[ext_resource type="Texture2D" uid="uid://pr63vd5jcxws" path="res://a45195410cfad76904014df856608b27.png" id="4_umahp"]
+
+[node name="Control" type="Control" unique_id=1483379817]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_qnk3e")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1004440416]
+layout_mode = 0
+offset_left = 368.0
+offset_top = -5.0
+offset_right = 782.0
+offset_bottom = 649.0
+
+[node name="collage R" type="Sprite2D" parent="." unique_id=255014130]
+position = Vector2(961, 324.125)
+scale = Vector2(0.55296296, 0.54187506)
+texture = ExtResource("1_48gys")
+
+[node name="Label" type="Label" parent="." unique_id=316811755]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 196.0
+offset_right = 782.0
+offset_bottom = 305.0
+theme_override_colors/font_color = Color(0.74856114, 0.35101855, 0.7456835, 1)
+theme_override_fonts/font = ExtResource("2_umahp")
+theme_override_font_sizes/font_size = 43
+text = "Mr. PAUL FRANK'S 
+      LABERINT"
+
+[node name="Label2" type="Label" parent="." unique_id=2051232242]
+layout_mode = 0
+offset_left = 404.0
+offset_top = 541.0
+offset_right = 795.0
+offset_bottom = 650.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_umahp")
+theme_override_font_sizes/font_size = 24
+text = "Ajuda en Paul a tornar a casa 
+                      
+"
+
+[node name="Button" type="Button" parent="." unique_id=1708598722]
+layout_mode = 0
+offset_left = 506.0
+offset_top = 440.0
+offset_right = 641.0
+offset_bottom = 495.0
+theme_override_colors/font_color = Color(0.8797844, 0, 0.49670067, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_colors/icon_normal_color = Color(1, 0.75, 0.75, 1)
+theme_override_colors/icon_focus_color = Color(1, 0.65999997, 0.65999997, 1)
+theme_override_colors/icon_disabled_color = Color(1, 0.63, 0.63, 0.4)
+theme_override_font_sizes/font_size = 34
+text = "PLAY"
+flat = true
+
+[node name="collage L" type="Sprite2D" parent="." unique_id=1135358231]
+position = Vector2(185, 326)
+scale = Vector2(0.55296296, 0.5433333)
+texture = ExtResource("1_48gys")
+
+[node name="paul frank" type="Sprite2D" parent="." unique_id=1171526320]
+position = Vector2(571, 359.99997)
+scale = Vector2(0.24354003, 0.2330986)
+texture = ExtResource("4_umahp")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
